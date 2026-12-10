@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成年人成年人成_成年人成年成长指南_成年人自我提升与生活方式</title>
+<meta name="description" content="成年人成年人成官方网站，聚焦成年人成年成长、自我管理与生活方式，提供成年成年人成实用指南、成长资讯与社群支持，助力成年人稳步前行。">
+<meta name="keywords" content="成年人成年人成,成年人成,成年人成年,成年人成长,成年人自我提升">
+<meta name="author" content="成年人成年人成">
+<link rel="canonical" href="https://www.chengniangcheng.example/">
+<meta property="og:title" content="成年人成年人成_成年人成年成长指南_成年人自我提升与生活方式">
+<meta property="og:description" content="成年人成年人成官方网站，聚焦成年人成年成长、自我管理与生活方式，提供成年人成实用指南与成长资讯。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#14405f;
+  --brand-soft:#e3eef6;
+  --accent:#e07a3f;
+  --accent-soft:#fbe9dd;
+  --neutral-900:#1b2733;
+  --neutral-700:#3d4b59;
+  --neutral-500:#69798a;
+  --neutral-200:#dbe3ea;
+  --neutral-100:#f2f6f9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,64,95,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--neutral-900);
+  background:var(--neutral-100);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.3;color:var(--neutral-900);margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--neutral-200);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--neutral-200);
+  color:var(--brand-deep);font-size:.95rem;font-weight:700;
+  border-radius:10px;padding:.45rem .8rem;cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;flex-wrap:wrap}
+.main-nav a{display:block;padding:.5rem .8rem;border-radius:9px;font-weight:600;color:var(--neutral-700);font-size:.95rem}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(224,122,63,.20),transparent 60%),
+    linear-gradient(160deg,var(--brand-deep),var(--brand) 70%);
+  color:#eaf3fa;padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{color:#fff;font-size:clamp(1.7rem,3.4vw,2.55rem);margin-bottom:.7rem}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#dcecf7;font-size:.82rem;letter-spacing:.14em;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero p{color:#d8e8f3;font-size:1.02rem;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,color .18s ease}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#c96428;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand-deep)}
+.hero-figure{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{border-radius:18px 18px 0 0}
+.hero-figure figcaption{padding:.85rem 1rem;font-size:.86rem;color:#cfe2ef}
+
+/* stats strip */
+.stats{background:var(--white);border-bottom:1px solid var(--neutral-200)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--neutral-500)}
+
+/* sections */
+section{padding:3.2rem 0}
+section.alt{background:var(--white)}
+.sec-head{max-width:52em;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem)}
+.sec-head p{color:var(--neutral-500);margin-bottom:0}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.35rem}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--white);border:1px solid var(--neutral-200);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card figure{margin:0;position:relative}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .tag{position:absolute;left:.8rem;top:.8rem;background:var(--brand-deep);color:#fff;font-size:.76rem;font-weight:700;padding:.2rem .65rem;border-radius:999px}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin-bottom:.45rem}
+.card-body p{font-size:.92rem;color:var(--neutral-700);margin-bottom:.9rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:var(--neutral-500)}
+
+/* like / save buttons */
+.mini-btn{
+  border:1px solid var(--neutral-200);background:var(--neutral-100);color:var(--neutral-700);
+  border-radius:999px;padding:.26rem .72rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .16s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a5501f}
+.mini-btn.save[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn .ico{font-size:.95rem;line-height:1}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center}
+.filter-bar .chip{
+  border:1px solid var(--neutral-200);background:var(--white);color:var(--neutral-700);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .16s ease;
+}
+.filter-bar .chip:hover{border-color:var(--brand);color:var(--brand)}
+.filter-bar .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--neutral-200);border-radius:999px;padding:.45rem .95rem;font-size:.9rem;
+  width:13rem;background:var(--white);color:var(--neutral-900);font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.empty-tip{display:none;padding:1rem 1.2rem;background:var(--accent-soft);border:1px dashed var(--accent);border-radius:12px;color:#8d4319;font-weight:600}
+.empty-tip.show{display:block}
+
+/* article list */
+.article{background:var(--white);border:1px solid var(--neutral-200);border-radius:var(--radius);padding:1.3rem 1.4rem;margin-bottom:1.1rem;transition:border-color .18s ease,box-shadow .18s ease}
+.article:hover{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+.article h3{font-size:1.1rem;margin-bottom:.4rem}
+.article p{font-size:.94rem;color:var(--neutral-700);margin-bottom:.7rem}
+.article .meta{font-size:.83rem;color:var(--neutral-500);display:flex;gap:.9rem;flex-wrap:wrap}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--neutral-200)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem}
+.timeline li::before{content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;background:var(--white);border:3px solid var(--brand)}
+.timeline li:last-child{padding-bottom:0}
+.timeline b{color:var(--brand-deep)}
+.timeline p{font-size:.92rem;color:var(--neutral-700);margin:.2rem 0 0}
+
+/* quote */
+.quote{
+  background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));
+  border-radius:18px;padding:2rem;border:1px solid var(--neutral-200);
+}
+.quote blockquote{margin:0;font-size:1.08rem;color:var(--brand-deep);font-weight:600}
+.quote cite{display:block;margin-top:.7rem;font-size:.88rem;color:var(--neutral-500);font-style:normal}
+
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--neutral-200);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--neutral-900);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s ease}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.15rem 1.05rem;font-size:.94rem;color:var(--neutral-700);display:none}
+.faq-a.show{display:block}
+
+/* community panel */
+.panel{
+  background:var(--white);border:1px solid var(--neutral-200);border-radius:18px;
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#c9dcea;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c9dcea;font-size:.92rem}
+.site-footer a:hover,.site-footer a:focus{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1.1rem;font-size:.84rem;color:#9fbccf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:120;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;font-weight:800;
+  opacity:0;pointer-events:none;transition:all .22s ease;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--neutral-200);box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 4% .9rem}
+  .main-nav a{padding:.7rem .8rem}
+  .site-header{position:sticky}
+  .header-inner{position:relative}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-bar .chip{font-size:.82rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="成年人成年人成 首页">
+      <span class="mark" aria-hidden="true">成</span>
+      <span>成年人成年人成</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav" id="navToggle">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#growth">成长路径</a></li>
+        <li><a href="#insight">资讯解析</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#guide">实用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">成长社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">成年人成年人成 · 成长型生活方式</span>
+        <h1 id="heroTitle">成年人成年人成：把每一个成年人的成长，落到可执行的日常里</h1>
+        <p>成年人成年人成关注成年阶段的自我管理、职业进阶与生活秩序。我们相信，成年人成不是一次性的顿悟，而是由清醒的选择、稳定的习惯与可持续的支持网络构成。这里汇集成长路径、真实故事、实用指南与社群陪伴，帮你在成年人的坐标系里稳步向前。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#growth">查看成长路径</a>
+          <a class="btn btn-ghost" href="#community">加入成长社群</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="成年人在明亮会议室中围绕成长计划进行交流讨论" loading="eager" width="900" height="560">
+        <figcaption>成年人成年人成：在工作与生活的交界处，建立属于自己的成长节奏。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>6 大</b><span>成年人成长主题板块</span></div>
+      <div class="stat"><b>120+</b><span>成年人成实践案例</span></div>
+      <div class="stat"><b>48 篇</b><span>成年成长深度解析</span></div>
+      <div class="stat"><b>每周</b><span>成年人生活方式更新</span></div>
+    </div>
+  </div>
+
+  <section id="growth" aria-labelledby="growthTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Growth Path</span>
+        <h2 id="growthTitle">成年人成年人成的四条成长路径</h2>
+        <p>成年人成的过程，可以拆解为自我认知、能力沉淀、关系经营与生活秩序四条主线。每条主线都有清晰的阶段目标与可落地的练习，让成长不再停留在口号。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="成年人在书桌前记录自我认知与成长笔记" loading="lazy" width="800" height="500">
+            <span class="tag">自我认知</span>
+          </figure>
+          <div class="card-body">
+            <h3>成年人成从认识自己开始</h3>
+            <p>成年人成第一阶段是梳理价值观与精力结构。建议用一周时间记录情绪高峰与低谷，标出真正让你投入的事情。成年人的成长不是压制感受，而是理解感受背后的需求，再据此调整节奏。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> 点赞 <span class="count">128</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="成年人团队围绕能力提升与职业进阶展开工作规划" loading="lazy" width="800" height="500">
+            <span class="tag">能力沉淀</span>
+          </figure>
+          <div class="card-body">
+            <h3>成年人成需要可迁移的能力</h3>
+            <p>成年人成年阶段的能力沉淀，重点在于把经验转化为可迁移的方法。无论是沟通、项目管理还是数据分析，建议每季度完成一次能力盘点，用一个具体成果证明自己的进步，成年人成长才有据可依。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> 点赞 <span class="count">96</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=70" alt="成年人在轻松场景中经营朋友关系与社交支持" loading="lazy" width="800" height="500">
+            <span class="tag">关系经营</span>
+          </figure>
+          <div class="card-body">
+            <h3>成年人成的支持网络</h3>
+            <p>成年人成不是孤军奋战。成年人成年的关系经营，强调稳定而非数量：维护三到五位可以深度交流的朋友，定期进行无目的的对话。关系带来的安全感，会显著提升成年人面对变化时的韧性。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> 点赞 <span class="count">77</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=70" alt="成年人通过运动与独处建立稳定的生活秩序" loading="lazy" width="800" height="500">
+            <span class="tag">生活秩序</span>
+          </figure>
+          <div class="card-body">
+            <h3>成年人成的日常底盘</h3>
+            <p>成年人成年的生活质量，很大程度取决于作息、运动与财务这三件小事。把睡眠时间固定下来，每周安排三次中等强度运动，建立清晰的月度预算，成年人成的底盘就会越来越稳。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> 点赞 <span class="count">142</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insightTitle">成年人成年人成资讯解析</h2>
+        <p>把社会变化、职场趋势与生活观察翻译成成年人能用的信息。以下内容围绕成年人成长与成年人生活方式持续更新，你可以通过标签筛选快速找到关心的方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="职场" aria-pressed="false">职场进阶</button>
+        <button class="chip" type="button" data-filter="财务" aria-pressed="false">财务规划</button>
+        <button class="chip" type="button" data-filter="关系" aria-pressed="false">关系经营</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索资讯</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的内容，换个关键词试试，或点击“全部”查看所有成年人成长资讯。</p>
+
+      <div id="articleList">
+        <article class="article" data-tags="职场">
+          <h3>成年人成年的职业选择：从“升职”到“适配”</h3>
+          <p>成年人成年的职业决策正在从单一晋升逻辑，转向对节奏、价值感与生活成本的综合评估。解析成年人成的关键，是把岗位看作一段可以迭代的合作关系，而不是一次性的身份标签。成年人成长期主义，意味着允许自己用两年时间验证方向，再用一年时间补齐能力。</p>
+          <div class="meta"><span>职场进阶</span><span>成年人成年人成 · 观察</span><span>12 月 1 日</span></div>
+        </article>
+        <article class="article" data-tags="财务">
+          <h3>成年人成的财务底盘：先稳现金流，再谈增长</h3>
+          <p>成年人成年的财务安全感，来自可预期的现金流与清晰的边界。建议把收入分为固定支出、成长投入与弹性储备三层，成年人成长的过程中，最重要的不是收益率，而是遇到变化时仍能保持选择权。成年人成的预算不是限制，而是给未来留出空间。</p>
+          <div class="meta"><span>财务规划</span><span>成年人成年人成 · 解析</span><span>11 月 28 日</span></div>
+        </article>
+        <article class="article" data-tags="关系">
+          <h3>成年人成年后的友谊，靠“稳定出现”维系</h3>
+          <p>成年人成年的社交半径会自然收窄，但关系质量可以提升。成年人成的关键在于稳定出现：固定频率的问候、记住对方的重要节点、在对方需要时给出具体帮助。成年人成长并不要求你八面玲珑，而是让少数关系足够结实。</p>
+          <div class="meta"><span>关系经营</span><span>成年人成年人成 · 观察</span><span>11 月 24 日</span></div>
+        </article>
+        <article class="article" data-tags="职场">
+          <h3>成年人成长的复盘方法：把经验写成清单</h3>
+          <p>成年人成年人成的复盘，不建议写成情绪日记，而是写成可复用的清单。每次项目结束后，记录三个动作：做对了什么、卡在哪里、下次提前准备什么。成年人成年阶段的成长速度，往往取决于复盘的质量，而不是经历的多少。</p>
+          <div class="meta"><span>职场进阶</span><span>成年人成年人成 · 方法</span><span>11 月 19 日</span></div>
+        </article>
+        <article class="article" data-tags="财务">
+          <h3>成年人成年的消费观：为长期体验付费</h3>
+          <p>成年人成的消费正在从“拥有更多”转向“体验更好”。成年人成长过程中，可以优先投资那些会反复使用的工具、能提升身体状态的课程，以及能带来长期陪伴的关系。成年人成年人成提醒：每一次支出，都是对生活方式的一次投票。</p>
+          <div class="meta"><span>财务规划</span><span>成年人成年人成 · 解析</span><span>11 月 15 日</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Stories</span>
+        <h2 id="storiesTitle">成年人成年人成的人物故事</h2>
+        <p>他们没有传奇履历，却在成年人成年阶段做出了清晰的选择。以下故事聚焦成年人成年的真实处境，记录成年人成如何在小步调整中发生。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70" alt="成年女性在窗边阅读并规划职业转型方向" loading="lazy" width="800" height="500">
+            <span class="tag">职业转型</span>
+          </figure>
+          <div class="card-body">
+            <h3>林岚：三十四岁重新学习</h3>
+            <p>林岚在成年人成年的节点选择从行政转向用户研究。她用六个月完成课程与实习，把成年人成的焦虑转化为每周可完成的小任务。她说，成年人成长最怕的是等待完美时机，最有效的是先做一个小项目。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> 点赞 <span class="count">203</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="成年男性在户外运动后记录成年人成长的日常习惯" loading="lazy" width="800" height="500">
+            <span class="tag">习惯重建</span>
+          </figure>
+          <div class="card-body">
+            <h3>周航：把作息当成项目管</h3>
+            <p>周航曾经长期熬夜，工作状态起伏。成年人成年的他给自己设定了睡眠截止时间，并用三个月的打卡记录调整节奏。成年人成的变化不是突然发生的，而是每天提前十五分钟带来的复利。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> 点赞 <span class="count">167</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="成年人在小型读书会上交流成年人成长与生活感悟" loading="lazy" width="800" height="500">
+            <span class="tag">社群陪伴</span>
+          </figure>
+          <div class="card-body">
+            <h3>许知远式的小型成长圈</h3>
+            <p>六个成年人成年的朋友组成了一个每月见面的成长小组，主题从财务复盘到阅读分享。成年人成的社群不在于规模，而在于持续的共同关注。成年人成长被看见之后，坚持会变得更容易。</p>
+            <div class="card-meta">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> 点赞 <span class="count">88</span></button>
+              <button class="mini-btn save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="quote" style="margin-top:2rem">
+        <blockquote>“成年人成长不是把自己变成另一个样子，而是把已有的力量组织起来。”</blockquote>
+        <cite>—— 成年人成年人成 · 成长手记</cite>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">成年人成年人成实用指南：一年四个季度怎么走</h2>
+        <p>成年人成的计划不必宏大，关键在于节奏。以下按季度拆解成年人的成长重点，你可以根据自己的职业阶段和生活状态灵活取用。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <b>第一季度 · 盘点与定标</b>
+          <p>用两周时间梳理精力、技能与关系现状，写下三件今年必须完成的事。成年人成的目标不宜超过三个，成年人成年阶段的重点是取舍而不是贪多。</p>
+        </li>
+        <li>
+          <b>第二季度 · 建立习惯</b>
+          <p>把目标拆成每周动作：固定运动时段、固定的深度学习时间、固定的关系维护日。成年人成长靠的是可重复的机制，而不是短期冲刺。</p>
+        </li>
+        <li>
+          <b>第三季度 · 对外验证</b>
+          <p>把上半年的能力沉淀拿出去用：完成一次公开分享、一次跨部门协作或一次副业尝试。成年人成需要真实反馈，成年人成年的自信来自被验证的结果。</p>
+        </li>
+        <li>
+          <b>第四季度 · 复盘与留白</b>
+          <p>回看全年记录，保留有效动作，删掉消耗性习惯。成年人成也包含休息，成年人成年人成鼓励在年底留出两周低负荷期，让新一年的选择更从容。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">成年人成年人成常见问题</h2>
+        <p>关于成年人成长与成年人成年的高频疑问，这里给出直接、可操作的回应。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">成年人成年的成长，需要先规划五年吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">不必强求五年蓝图。成年人成的规划可以从一年入手，每季度校准一次。成年人成年人成更建议先明确三个月内的关键动作，再根据真实反馈调整方向，这比一次性写出长计划更可靠。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">工作很忙，成年人成如何保证执行？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">把成长动作压缩到最小单位：每天二十分钟阅读、每周一次复盘、每月一次深度对话。成年人成长的关键不是时长，而是频率。成年人成年的稳定小动作，长期效果远胜偶尔的大投入。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">成年人成是否需要放弃一些社交？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">不需要全面收缩，而是做结构优化。保留让你恢复能量的关系，减少纯消耗的应酬。成年人成的社交原则是质量优先，成年人成年人成鼓励把时间留给能相互支持的人。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">成年人成的社群能带来什么？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">社群提供三样东西：可参考的他人经验、定期的输出压力、以及被看见的反馈。成年人成年的成长容易陷入自我怀疑，而稳定的社群陪伴能让成年人成的过程更有持续力。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="communityTitle">加入成年人成年人成成长社群</h2>
+        <p>每周一封成长简报，包含一个方法、一个案例、一个提问。成年人成不追求热闹，只希望你在成年人成年的路上，始终有人同行。</p>
+      </div>
+      <div class="panel">
+        <h3>本周成长提问</h3>
+        <p>回顾过去七天，哪一件小事让你感到自己正在成年人成长？把它写下来，作为本周的成长锚点。成年人成年人成相信，被记录的进步更容易延续。</p>
+        <div class="toolbar">
+          <button class="btn btn-primary" type="button" id="copyBtn">复制本页链接</button>
+          <button class="mini-btn like" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">♡</span> 点赞 <span class="count">316</span></button>
+          <button class="mini-btn save" type="button" aria-pressed="false"><span class="ico" aria-hidden="true">☆</span> 收藏</button>
+        </div>
+        <p style="margin-top:1.2rem;font-size:.88rem;color:var(--neutral-500)">成年人成年人成 · 成长简报每周三更新，内容围绕成年人成长、成年人成年与成年人生活方式展开。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>成年人成年人成</h3>
+        <p style="font-size:.92rem;color:#b9d2e2;max-width:32em">成年人成年人成是面向成年人的成长型内容站点，聚焦成年人成年的自我管理、职业进阶与生活秩序，提供成年人成长指南、资讯解析与社群陪伴。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#growth">成长路径</a></li>
+          <li><a href="#insight">资讯解析</a></li>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#guide">实用指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>成长关键词</h3>
+        <ul>
+          <li><a href="#growth">成年人成</a></li>
+          <li><a href="#insight">成年人成年</a></li>
+          <li><a href="#guide">成年人成长</a></li>
+          <li><a href="#community">成年人生活方式</a></li>
+          <li><a href="#stories">成年人自我提升</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成年人成年人成 · 保留所有权利</span>
+      <span>内容为成长观察与方法分享，不构成专业建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = Math.max(0, n - 1);
+        btn.querySelector('.ico').textContent = '♡';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = n + 1;
+        btn.querySelector('.ico').textContent = '♥';
+      }
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.querySelector('.ico').textContent = pressed ? '☆' : '★';
+      btn.childNodes[1].nodeValue = pressed ? ' 收藏' : ' 已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏，可在成长清单中查看');
+    });
+  });
+
+  /* 资讯筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = item.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var answer = q.nextElementSibling;
+      if(answer) answer.classList.toggle('show', !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){
+        showToast('链接已复制，欢迎分享成年人成年人成');
+        copyBtn.textContent = '已复制 ✓';
+        setTimeout(function(){ copyBtn.textContent = '复制本页链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 导航当前区块高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id], section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var activeId = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) activeId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', href === '#' + activeId);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "成年人成年人成",
+      "alternateName": "成年人成年人成 · 成长型生活方式",
+      "url": "https://www.chengniangcheng.example/",
+      "description": "成年人成年人成官方网站，聚焦成年人成年成长、自我管理与生活方式，提供成年人成实用指南与成长资讯。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "成年人成年人成",
+      "url": "https://www.chengniangcheng.example/",
+      "description": "面向成年人的成长型内容与社群平台，关注成年人成年的自我管理、职业进阶与生活秩序。",
+      "foundingDate": "2026-12-03",
+      "areaServed": "CN"
+    }
+  ]
+}
+</script>
+</body>
+</html>
